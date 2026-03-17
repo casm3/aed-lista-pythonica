@@ -14,4 +14,5 @@ def modify_guest_list(
     Returns:
         list[str]: lista atualizada
     """
-    pass
+    guests[guests.index(unavailable)] = new_guest
+    return guests
