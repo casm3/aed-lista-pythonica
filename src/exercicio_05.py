@@ -1,12 +1,2 @@
 def famous_quote(author: str, quote: str) -> str:
-    """
-    Retorna uma frase com autor e citação.
-
-    Args:
-        author (str): nome do autor
-        quote (str): citação
-
-    Returns:
-        str: "<author> once said, '<quote>'"
-    """
-    pass
+    return f"{author} once said, '{quote}'" # KKKKKKKKKKKK eu procurando uns 5 minutos porque não tava rodando mas era a aspas simples.
