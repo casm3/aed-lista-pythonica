@@ -1,4 +1,5 @@
 def clean_name(name: str) -> str:
+    return name.strip()
     """
     Remove espaços em branco no início e no fim da string.
 

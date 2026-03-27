@@ -1,4 +1,5 @@
 def calculate_eight() -> list[str]:
+    return ["4 + 4", "10 - 2", "4 * 2", "32 // 4"]
     """
     Retorna uma lista com quatro expressões matemáticas distintas
     que resultam no valor 8.

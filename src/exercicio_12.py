@@ -2,6 +2,10 @@ def add_guests(
     guests: list[str],
     new_guests: list[str]
 ) -> list[str]:
+    updatelist = guests + new_guests
+    return updatelist
+
+
     """
     Adiciona múltiplos convidados à lista.
 
