@@ -1,11 +1,6 @@
 def shrink_guest_list(guests: list[str]) -> list[str]:
-    """
-    Reduz a lista para apenas dois convidados.
 
-    Args:
-        guests (list[str]): lista original
+    guests = guests[:2]
+    return guests
 
-    Returns:
-        list[str]: lista com apenas dois elementos
-    """
-    pass
+    
