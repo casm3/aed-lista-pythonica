@@ -1,11 +1,7 @@
 def greet_names(names: list[str]) -> list[str]:
-    """
-    Retorna uma lista de saudações para cada nome.
+    for name in names:
+        names[names.index(name)] = f"Hello, {name}!"
+    
+    return names
 
-    Args:
-        names (list[str]): lista de nomes
-
-    Returns:
-        list[str]: lista com mensagens "Hello, <name>!"
-    """
-    pass
+print(greet_names(["Alice", "Bob", "Charlie"]))
