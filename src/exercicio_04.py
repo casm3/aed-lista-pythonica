@@ -8,4 +8,8 @@ def format_name(name: str) -> tuple[str, str, str]:
     Returns:
         tuple[str, str, str]: (lowercase, uppercase, titlecase)
     """
-    pass
+    minusculo = name.lower()
+    maiusculo = name.upper()
+    titulo = name.title()
+
+    return (minusculo, maiusculo, titulo)
