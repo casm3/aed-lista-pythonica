@@ -19,4 +19,5 @@ def calculate_eight() -> list[str]:
     Returns:
         list[str]: lista de expressões matemáticas
     """
-    pass
+    return ["4+4","14-6","2*4","24/3"]
+    

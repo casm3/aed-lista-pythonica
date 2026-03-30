@@ -14,4 +14,4 @@ def modify_guest_list(
     Returns:
         list[str]: lista atualizada
     """
-    pass
+    return [new_guest if nome == unavailable else nome for nome in guests]
