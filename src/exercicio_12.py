@@ -2,14 +2,10 @@ def add_guests(
     guests: list[str],
     new_guests: list[str]
 ) -> list[str]:
-    """
-    Adiciona múltiplos convidados à lista.
 
-    Args:
-        guests (list[str]): lista original
-        new_guests (list[str]): novos convidados
+    list_final = guests
 
-    Returns:
-        list[str]: lista atualizada
-    """
-    pass
+    for adicionar in (new_guests):
+        list_final.append(adicionar)
+        
+    return list_final
