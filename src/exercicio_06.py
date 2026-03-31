@@ -9,3 +9,4 @@ def clean_name(name: str) -> str:
         str: nome sem espaços nas extremidades
     """
     pass
+    return name.replace(" ", "")

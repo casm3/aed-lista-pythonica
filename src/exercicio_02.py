@@ -9,3 +9,4 @@ def simple_message(message: str) -> str:
         str: a mesma mensagem
     """
     pass
+    return message
