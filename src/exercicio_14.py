@@ -9,3 +9,4 @@ def generate_numbers(n: int) -> list[int]:
         list[int]: lista [1, 2, ..., n]
     """
     pass
+    return list(range(1, n + 1))
