@@ -13,3 +13,7 @@ def add_guests(
         list[str]: lista atualizada
     """
     pass
+
+    guests.extend(new_guests)
+
+    return guests

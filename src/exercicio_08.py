@@ -9,3 +9,4 @@ def favorite_number(n: int) -> str:
         str: "Your favorite number is <n>"
     """
     pass
+    return f"Your favorite number is {n}"

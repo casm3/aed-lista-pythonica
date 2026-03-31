@@ -9,3 +9,4 @@ def is_even(n: int) -> bool:
         bool: True se for par, False caso contrário
     """
     pass
+    return  n % 2 == 0

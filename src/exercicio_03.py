@@ -9,3 +9,4 @@ def personal_message(name: str) -> str:
         str: saudação no formato "Hello, <name>!"
     """
     pass
+    return f"Hello, {name}!" 

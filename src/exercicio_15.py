@@ -9,3 +9,5 @@ def sum_numbers(n: int) -> int:
         int: soma total
     """
     pass
+    return sum(range(1, n + 1))
+

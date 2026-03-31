@@ -9,3 +9,4 @@ def shrink_guest_list(guests: list[str]) -> list[str]:
         list[str]: lista com apenas dois elementos
     """
     pass
+    return guests[0:2]
