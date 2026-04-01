@@ -1,11 +1,2 @@
-def generate_numbers(n: int) -> list[int]:
-    """
-    Gera uma lista de números de 1 até n.
-
-    Args:
-        n (int): limite superior
-
-    Returns:
-        list[int]: lista [1, 2, ..., n]
-    """
-    pass
+def generate_numbers(numero):
+    return list(range(1, numero + 1))
