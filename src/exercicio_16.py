@@ -1,11 +1,10 @@
 def odd_numbers(n: int) -> list[int]:
-    """
-    Retorna os números ímpares de 1 até n.
+    resultado = []
 
-    Args:
-        n (int): limite superior
+    for i in range(1, n + 1):
+        resto = i % 2
+    
+        if resto != 0:
+            resultado.append(i)
 
-    Returns:
-        list[int]: lista de números ímpares
-    """
-    pass
+    return resultado

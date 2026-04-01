@@ -1,11 +1,8 @@
 def format_name(name: str) -> tuple[str, str, str]:
-    """
-    Retorna o nome em diferentes formatos.
+    nome_minusc = name.lower()
+    nome_maiusc = name.upper()
+    nome_capi = name.capitalize()
 
-    Args:
-        name (str): nome de entrada
+    resultado =(nome_minusc, nome_maiusc, nome_capi)
 
-    Returns:
-        tuple[str, str, str]: (lowercase, uppercase, titlecase)
-    """
-    pass
+    return resultado
