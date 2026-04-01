@@ -1,11 +1,2 @@
-def odd_numbers(n: int) -> list[int]:
-    """
-    Retorna os números ímpares de 1 até n.
-
-    Args:
-        n (int): limite superior
-
-    Returns:
-        list[int]: lista de números ímpares
-    """
-    pass
+def odd_numbers(numeros):
+    return list(range(1, numeros + 1, 2))

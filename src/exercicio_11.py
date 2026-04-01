@@ -1,17 +1,5 @@
-def modify_guest_list(
-    guests: list[str],
-    unavailable: str,
-    new_guest: str
-) -> list[str]:
-    """
-    Substitui um convidado indisponível por outro.
-
-    Args:
-        guests (list[str]): lista original
-        unavailable (str): convidado a ser removido
-        new_guest (str): novo convidado
-
-    Returns:
-        list[str]: lista atualizada
-    """
-    pass
+def modify_guest_list(convidados, nome_antigo, nome_novo):
+    posicao = convidados.index(nome_antigo)
+    convidados[posicao] = nome_novo
+    convidados.append(nome_novo)
+    return convidados
