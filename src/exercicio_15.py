@@ -1,11 +1,9 @@
 def sum_numbers(n: int) -> int:
-    """
-    Calcula a soma dos números de 1 até n.
+    i = 1
+    sum = 0
 
-    Args:
-        n (int): limite superior
+    while i <= n:
+        sum += i
+        i += 1
 
-    Returns:
-        int: soma total
-    """
-    pass
+    return sum
